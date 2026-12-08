@@ -27,11 +27,6 @@ js/search.js      recherche automatique de builds
 js/app.js         interface
 ```
 
-## Lancer le projet
-
-C'est un site statique : il suffit d'ouvrir `index.html`, ou de le publier avec **GitHub Pages**
-(Settings → Pages → branche `main`, dossier `/root`).
-
 ## À savoir
 
 - Les valeurs de talents dans `js/effects.js` sont **indicatives** : on les corrige directement dans ce fichier.
