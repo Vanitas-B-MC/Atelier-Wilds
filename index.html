@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="wilds">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atelier de builds — Monster Hunter Wilds</title>
+  <meta name="description" content="Planificateur de builds pour Monster Hunter Wilds : équipement, talents, calcul de dégâts et recherche automatique.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Inter:wght@400;600&family=Orbitron:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">⚔</span>
+      <div>
+        <h1>Atelier de builds</h1>
+        <p class="sub">Monster Hunter Wilds</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <select id="locale" aria-label="Langue des données">
+        <option value="fr">FR</option>
+        <option value="en">EN</option>
+      </select>
+      <button id="themeBtn" class="btn ghost">Thème néon</button>
+    </div>
+  </header>
+
+  <nav class="tabs">
+    <button data-tab="build" class="active">Build</button>
+    <button data-tab="search">Recherche auto</button>
+    <button data-tab="saved">Mes builds</button>
+  </nav>
+
+  <div id="status" class="status">Chargement des données…</div>
+
+  <main>
+    <section id="tab-build" class="tab active">
+      <div class="layout">
+        <div id="equip" class="equip"></div>
+        <aside class="side">
+          <div class="panel" id="skills"></div>
+          <div class="panel" id="damage"></div>
+          <div class="panel" id="stats"></div>
+        </aside>
+      </div>
+      <div class="share-bar">
+        <button id="shareBtn" class="btn primary">Copier le lien du build</button>
+        <button id="resetBtn" class="btn ghost">Réinitialiser</button>
+      </div>
+    </section>
+
+    <section id="tab-search" class="tab">
+      <div class="panel" id="searchPanel"></div>
+      <div id="results"></div>
+    </section>
+
+    <section id="tab-saved" class="tab">
+      <div class="panel" id="savedPanel"></div>
+    </section>
+  </main>
+
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h2 id="modalTitle"></h2>
+        <button id="modalClose" class="btn ghost small" aria-label="Fermer">✕</button>
+      </div>
+      <div class="modal-filters" id="modalFilters"></div>
+      <div class="modal-list" id="modalList"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status"></div>
+
+  <footer>
+    Projet fan non officiel par <a href="https://github.com/Vanitas-B-MC">Vanitas-B-MC</a> ·
+    Données : <a href="https://docs.wilds.mhdb.io">wilds.mhdb.io</a> ·
+    Monster Hunter est une marque de Capcom.
+  </footer>
+
+  <script src="js/effects.js"></script>
+  <script src="js/motion-values.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/calc.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
